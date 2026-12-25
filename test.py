@@ -1,1 +1,0 @@
-print("Xin chao tat ca moi nguoi minh la Nam")
